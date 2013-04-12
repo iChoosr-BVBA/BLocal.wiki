@@ -1,3 +1,4 @@
+ 
 # Getting Started
 Right now BLocal is still only beginning to resemble a fully fledged open source project. I am working on getting some documentation up. There is a .docx included in the documentation folder that will help you out with setting up your project. Furthermore, taking a look at the demo project, should teach you all the basics you need to know to get yourself started.
 
