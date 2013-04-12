@@ -1,11 +1,5 @@
-# x
-# Getting Started
-Right now BLocal is still only beginning to resemble a fully fledged open source project. I am working on getting some documentation up. There is a .docx included in the documentation folder that will help you out with setting up your project. Furthermore, taking a look at the demo project, should teach you all the basics you need to know to get yourself started.
+Welcome to the BLocal wiki!
 
-Don't forget to look at the [Hello World](https://github.com/Soflar/BLocal/wiki/Hello-World) guide.
+Are you here to read about the [project status](https://github.com/Soflar/BLocal/wiki/About-the-project), or would you rather get your hands dirty with our [Hello World](https://github.com/Soflar/BLocal/wiki/Hello-World) example?
 
-# How tested is BLocal?
-BLocal has been used in several of my own projects. All features work quite well (the XMLValueProvider is definitely a bit outdated). No unit tests have been written so far. I do plan to add them in the future.
-
-# More Documentation
-More documentation will follow.
+That's all the documentation we have for now, folks!
