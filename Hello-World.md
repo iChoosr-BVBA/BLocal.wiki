@@ -1,3 +1,6 @@
+## NuGet
+You can get [get this project on NuGet](https://nuget.org/packages/BLocal.Web). This will add the required assembly references as well as two other files (jquery.localization.js, jquery.localization.css), which will be covered in a second tutorial.
+
 ## Assembly References to add to your project
 * BLocal (.dll)
 * BLocal.Web (.dll)
