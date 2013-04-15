@@ -56,7 +56,29 @@ Let's add some lines to the <head> section to get the editor
 
 Try to run this page, this should get you a localized value on your screen which you can edit. Reload the page to see that it was persisted. Cool, let's continue by localizing our title.
 
-Change
-`<title>Hello JsLink</title>`
-into
-`<title>@local.Value("pagetitle")</title>`
+Change `<title>Hello JsLink</title>` into `<title>@local.Value("pagetitle")</title>`. Run the page. Your title is now localized. Too bad you can't hover over the page title and edit it... Or can you? Let's make another change just before `</body>`.
+```
+@using BLocal.Web
+@{
+    Layout = null;
+    var local = @Html.Local(); // if you did not use IoC, you should be passing parameters here.
+}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hello JsLink</title>
+        <!-- make sure to reference jQuery before referencing jquery.localization.js. As the name suggests, there is a dependency -->
+        <script type="text/javascript" src="@Url.Content("~/Scripts/jquery-1.9.1.min.js")"></script>
+        <!-- This line renders references to javascript and css required for in-page debugging. If you used NuGet, it will know where to find them automatically. -->
+        @local.JsLink()
+    </head>
+    <body>
+        <div>
+            <!-- simple paragraph -->
+            @local.Paragraph("helloworld")
+        </div>
+        <!-- this makes it so that all values that cannot be directly edit, can still be shown by pressing 'enter' while hovering over nothing -->
+        @local.JsValueSummary()
+    </body>
+</html>
+```
