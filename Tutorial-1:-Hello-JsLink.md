@@ -40,9 +40,9 @@ Let's add some lines to the <head> section to get the editor
 <html>
     <head>
         <title>Hello JsLink</title>
-        <!-- make sure to reference jQuery before referencing jquery.localization. As the name suggests, there is a dependency -->
+        <!-- make sure to reference jQuery before referencing jquery.localization.js. As the name suggests, there is a dependency -->
         <script type="text/javascript" src="@Url.Content("~/Scripts/jquery-1.9.1.min.js")"></script>
-        <!-- This line render references to javascript and css required for in-page debugging. If you use nuget, it will know where to find them automatically. -->
+        <!-- This line renders references to javascript and css required for in-page debugging. If you used NuGet, it will know where to find them automatically. -->
         @local.JsLink()
     </head>
     <body>
