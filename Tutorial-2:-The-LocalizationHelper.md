@@ -57,7 +57,8 @@ Approach 2: We break out of our current context to go to a second part. This can
 }
 or
 @{
-    var localGeneral = @local.ForPart(new Part("General));
+    //usually found at the top of the page
+    var localGeneral = @local.ForPart(new Part("General"));
 }
 @localGeneral.Paragraph("companyslogan");
 ```
