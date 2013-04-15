@@ -72,3 +72,7 @@ Don't forget the @using statement at the top (or you can set it up in your web.c
     </body>
 </html>
 ```
+
+#There's more!
+
+If you'd like to explore the more awesome features of our localization system, check out [Tutorial 1: Hello JsLink](https://github.com/BackseatDevelopers/BLocal/wiki/Tutorial-1:-Hello-JsLink)
