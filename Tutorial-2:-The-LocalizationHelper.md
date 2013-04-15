@@ -8,8 +8,11 @@ The localization Helper is the thing you get back when you call @Html.Local(). I
 ## Syntactic sugar
 Although Razor's HtmlHelper was a HUGE step in the good direction, I still wasn't quite happy about it. When I did a rewrite of it with the LocalizationHelper, I decided to make some additional changes. Here are some examples of normal MVC versus our new helper .
 
-HtmlHelper (standard):
+Standard .NET:
 ```
+@Imports AppName.My.Resources
+<p>@Messages.Foo</p>
+or
 <p><%$ Resources:WebResources, LocalizedParagraph %></p>
 ```
 LocalizationHelper (BLocal)
