@@ -28,14 +28,15 @@ Although Razor's HtmlHelper was a HUGE step in the good direction, I still wasn'
 Standard .NET (more complex example)
 ```
 
-        @using (Html.BeginForm("Index", "Home", FormMethod.Post, new {id = "form", title = @Messages.FormTitle, @class = "myform " + formActive ? "active" : ""})) {
+        @using (Html.BeginForm("Index", "Home", FormMethod.Post, new {id = "form", title = @Messages.FormTitle, @class = "myform " + formActive ? "active" : "", data_name="Sam"})) {
             
         }
 ```
 LocalizationHelper (more complex example)
 ```
-        @using (local.BeginForm("Index", "Home", null, FormMethod.Post).Id("form").AttrKey("title", "formtitle").Class("myform").ClassIf(formActive, "active").Open())
-        {
+        @using (local.BeginForm("Index", "Home", null, FormMethod.Post).Id("form").AttrKey("title", "formtitle").Class("myform").ClassIf(formActive, "active").Data("name", "Sam").Open()) {
             
         }
 ```
+
+As you can see, both take up about the same space, but the second example is more fun to type, easier to read and less prone to error.
