@@ -34,7 +34,7 @@ Standard .NET (more complex example)
 ```
 LocalizationHelper (more complex example)
 ```
-        @using (local.BeginForm("Index", "Home", null, FormMethod.Post).Id("form").AttrKey("title", "formtitle").Class("myform").ClassIf(formActive, "active"))
+        @using (local.BeginForm("Index", "Home", null, FormMethod.Post).Id("form").AttrKey("title", "formtitle").Class("myform").ClassIf(formActive, "active").Open())
         {
             
         }
