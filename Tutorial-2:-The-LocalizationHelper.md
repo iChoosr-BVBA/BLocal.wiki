@@ -60,9 +60,9 @@ or
     //usually found at the top of the page
     var localGeneral = @local.ForPart(new Part("General"));
 }
-@localGeneral.Paragraph("companyslogan");
+@localGeneral.Paragraph("companyslogan")
 or
-@local.ForPart(new Part("General")).Paragraph("companyslogan");
+@local.ForPart(new Part("General")).Paragraph("companyslogan")
 ```
 
 The first one is good for blocks of code in the same part. The second one is good for using throughout your app. There is also a .ForSubPart() method which allows you to divide one (perhaps large) page into different segments easily, or to further structure your general parts. I guess you can see where this is going.
