@@ -10,7 +10,7 @@ Although Razor's HtmlHelper was a HUGE step in the good direction, I still wasn'
 
 HtmlHelper (standard):
 ```
-<p>This is a paragraph in razor (non-localized)</p>
+<p><%$ Resources:WebResources, LocalizedParagraph %></p>
 ```
 LocalizationHelper (BLocal)
 ```
