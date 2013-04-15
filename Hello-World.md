@@ -44,6 +44,7 @@ public static class LocalizationContainer
 LocalizationContainer.Repository = new LocalizationRepository(valueProvider, notifier, localeProvider, partProvider, logger);
 ```
 ## Getting a hold of the localization inside your view (demonstrated with Razor)
+Don't forget the @using statement at the top (or you can set it up in your web.config if you prefer)
 ```
 @using BLocal.Web
 @{
