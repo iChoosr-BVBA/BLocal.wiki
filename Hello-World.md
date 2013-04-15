@@ -76,3 +76,7 @@ Don't forget the @using statement at the top (or you can set it up in your web.c
 #There's more!
 
 If you'd like to explore the more awesome features of our localization system, check out [Tutorial 1: Hello JsLink](https://github.com/BackseatDevelopers/BLocal/wiki/Tutorial-1:-Hello-JsLink)
+
+#Demo available
+
+Can't get the example to work? See if you can figure it out by downloading [our demo app](https://github.com/BackseatDevelopers/BLocal/tree/master/BLocal.Web.Demo) which has the basic setup.
