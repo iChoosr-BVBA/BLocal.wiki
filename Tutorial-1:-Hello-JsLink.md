@@ -8,4 +8,26 @@ JsLink is one of the more important things of that come with BLocal.Web. It link
 TLDR: JsLink lets you change your localized text in-site. Awesome!
 
 ## How do I set it up?
-First off, we're assuming you have basic your basic localization set up. This implies that when you call @Html.Local() in your view (with parameters if you used the static example), it doesn't throw any exceptions and simply returns you a LocalizationHelper. 
+First off, we're assuming you have basic your basic localization set up. This implies that when you call @Html.Local() in your view (with parameters if you used the static example), it doesn't throw any exceptions and simply returns you a LocalizationHelper.
+
+Let's start off with a very basic page:
+
+```
+@using BLocal.Web
+@{
+    Layout = null;
+    var local = @Html.Local(); // if you did not use IoC, you should be passing parameters here.
+}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hello JsLink</title>
+    </head>
+    <body>
+        <div>
+            <!-- simple paragraph -->
+            @local.Paragraph("helloworld")
+        </div>
+    </body>
+</html>
+```
