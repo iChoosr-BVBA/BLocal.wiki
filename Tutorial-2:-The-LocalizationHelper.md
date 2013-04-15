@@ -40,3 +40,26 @@ LocalizationHelper (more complex example)
 ```
 
 As you can see, both take up about the same space, but the second example is more fun to type, easier to read and less prone to error.
+
+## Parts and SubParts
+As you might be aware, BLocal automatically resolves Parts and Locales depending on which providers you injected it with. Out of the box we provide the MvcLocaleProvider and MvcPartProvider, which get their respective data from the HttpRequest context and the RouteValueDictionary behind the scenes.
+
+For the PartProvider in particular, this means it will automatically resolve the current localization context to Home.Index (assuming you're on /Home/Index), or whatever Controller/Action you are on. Of course you don't always want to be in there, let's say you have some common text that appears on different pages.
+
+Approach 1: Assuming these values are only needed for pages from the Home controller, define them on the "Home" part (will need to be edited manually with the debugger, or via the Localization Manager app which can be downloaded for free from this github)
+
+Approach 2: We break out of our current context to go to a second part. This can be done in two ways:
+
+```
+<!-- Tip: create a static class containing all your general parts and then use them here instead of new Part() -->
+@using(local.BeginPart(new Part("General"))) {
+    @local.Paragraph("companyslogan")
+}
+or
+@{
+    var localGeneral = @local.ForPart(new Part("General));
+}
+@localGeneral.Paragraph("companyslogan");
+```
+
+The first one is good for blocks of code in the same part. The second one is good for using throughout your app. There is also a .ForSubPart() method which allows you to divide one (perhaps large) page into different segments easily, or to further structure your general parts. I guess you can see where this is going.
