@@ -82,3 +82,5 @@ Change `<title>Hello JsLink</title>` into `<title>@local.Value("pagetitle")</tit
     </body>
 </html>
 ```
+
+Got everything working? Go you! It's time to check out [the second tutorial](https://github.com/BackseatDevelopers/BLocal/wiki/Tutorial-2:-The-LocalizationHelper)!
