@@ -53,3 +53,10 @@ Let's add some lines to the <head> section to get the editor
     </body>
 </html>
 ```
+
+Try to run this page, this should get you a localized value on your screen which you can edit. Reload the page to see that it was persisted. Cool, let's continue by localizing our title.
+
+Change
+`<title>Hello JsLink</title>`
+into
+`<title>@local.Value("pagetitle")</title>`
