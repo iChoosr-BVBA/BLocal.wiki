@@ -1,7 +1,7 @@
 # Software requirements
   * [ruby](https://github.com/iChoosr-BVBA/GroupSales/wiki/Setup-ruby)
   * rake
-  * git hooks (https://github.com/icefox/git-hooks)
+  * git hooks (https://github.com/iChoosr-BVBA/GroupSales/wiki/How-to-configure-post-pull-hook-script)
   * mvc 3: http://www.asp.net/mvc/mvc3
   * mvc 3.0.0.1 patch: http://www.microsoft.com/en-us/download/details.aspx?id=44533
 
