@@ -1,7 +1,6 @@
 # Software requirements
-  * [ruby 1.9.3]
+  * [ruby](https://github.com/iChoosr-BVBA/GroupSales/wiki/Setup-ruby)
   * rake
-  * ruby gems
   * git hooks (https://github.com/icefox/git-hooks)
   * mvc 3: http://www.asp.net/mvc/mvc3
   * mvc 3.0.0.1 patch: http://www.microsoft.com/en-us/download/details.aspx?id=44533
