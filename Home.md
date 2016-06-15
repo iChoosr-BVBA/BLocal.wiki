@@ -1,5 +1,7 @@
 Welcome to the BLocal wiki!
 
+[[Setup your environment|Requirements]]
+
 Are you here to read about the [project status](https://github.com/BackseatDevelopers/BLocal/wiki/About-the-project), or would you rather get your hands dirty with our [Hello World](https://github.com/BackseatDevelopers/BLocal/wiki/Hello-World) example?
 
 Tutorials:
